@@ -1,0 +1,21 @@
+CarID,Brand,Model,Type,Year,Fuel,Seats,PricePerDay,Available
+C001,Maruti Suzuki,Swift,Hatchback,2024,Petrol,5,1500,Yes
+C002,Hyundai,i20,Hatchback,2023,Petrol,5,1700,Yes
+C003,Tata,Tiago EV,Hatchback,2024,Electric,5,1800,Yes
+C004,Honda,City,Sedan,2024,Petrol,5,2500,Yes
+C005,Skoda,Slavia,Sedan,2023,Petrol,5,2600,Yes
+C006,Volkswagen,Virtus,Sedan,2024,Petrol,5,2700,Yes
+C007,Hyundai,Creta,SUV,2024,Diesel,5,3200,Yes
+C008,Kia,Seltos,SUV,2023,Diesel,5,3100,Yes
+C009,Tata,Nexon,SUV,2024,Petrol,5,2800,Yes
+C010,Mahindra,XUV700,SUV,2024,Diesel,7,4200,Yes
+C011,Mahindra,Thar,SUV,2023,Diesel,4,3800,Yes
+C012,Toyota,Fortuner,SUV,2023,Diesel,7,5800,Yes
+C013,Toyota,Innova Crysta,MPV,2024,Diesel,7,3900,Yes
+C014,Maruti Suzuki,Ertiga,MPV,2024,CNG,7,2400,Yes
+C015,Maruti Suzuki,Brezza,SUV,2024,Petrol,5,2300,Yes
+C016,Tata,Punch,SUV,2023,Petrol,5,1900,Yes
+C017,Renault,Kwid,Hatchback,2022,Petrol,5,1200,Yes
+C018,MG,Hector,SUV,2023,Petrol,5,3300,Yes
+C019,Honda,Amaze,Sedan,2022,Petrol,5,2000,Yes
+C020,Mahindra,Scorpio-N,SUV,2024,Diesel,7,4000,Yes
